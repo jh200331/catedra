@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080f20">
+    <title>LÍDER 360°</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main class="app">
+        <header>
+            <div class="logo">L360</div>
+            <div>
+                <small>CÁTEDRA IV</small>
+                <b>LÍDER 360°</b>
+            </div>
+            <span class="tag">SIMULADOR</span>
+        </header>
+
+        <section id="home" class="screen active">
+            <div class="hero">
+                <div class="crown">♛</div>
+                <small>EL FUTURO DE TU EQUIPO ESTÁ EN TUS MANOS</small>
+                <h1>Las decisiones<br><em>definen al líder.</em></h1>
+                <p>Responde preguntas sobre liderazgo, competencias y sostenibilidad empresarial; avanza desde conceptos básicos hasta retos estratégicos.</p>
+            </div>
+            <div class="brief">
+                <b>● TU MISIÓN</b>
+                <p>Completa 26 preguntas en tres niveles: 12 básicas, 7 intermedias y 7 avanzadas.</p>
+                <div>◈ Confianza　 ✦ Motivación　 ◎ Resultados</div>
+                <p class="max-score">Puntaje máximo posible: <strong id="max-score">0</strong> puntos</p>
+            </div>
+            <label for="name">IDENTIFICACIÓN DEL LÍDER</label>
+            <input id="name" maxlength="24" placeholder="Escribe tu nombre">
+            <button id="start">INICIAR MISIÓN　 ↗</button>
+        </section>
+
+        <section id="game" class="screen">
+            <div class="meta">
+                <b id="mission">PREGUNTA 1 / 26</b>
+                <b>★ <span id="score">0</span> PTS</b>
+            </div>
+            <div class="progress"><i id="progress"></i></div>
+            <div class="team">
+                <small>ESTADO DEL EQUIPO</small>
+                <b>Indicadores de liderazgo</b>
+                <div class="meters">
+                    <div>
+                        ◈ Confianza <strong id="trust">70%</strong>
+                        <i><u id="trustbar"></u></i>
+                    </div>
+                    <div>
+                        ✦ Motivación <strong id="motivation">70%</strong>
+                        <i><u id="motivationbar"></u></i>
+                    </div>
+                    <div>
+                        ◎ Resultados <strong id="results">70%</strong>
+                        <i><u id="resultsbar"></u></i>
+                    </div>
+                </div>
+            </div>
+            <article>
+                <div id="icon" class="icon">👥</div>
+                <small id="category"></small>
+                <h2 id="title"></h2>
+                <p id="story"></p>
+            </article>
+            <div class="choose">ELIGE TU DECISIÓN</div>
+            <div id="choices"></div>
+            <div id="feedback" class="feedback hidden"></div>
+            <button id="next" class="hidden">SIGUIENTE MISIÓN　 →</button>
+        </section>
+
+        <section id="end" class="screen ending">
+            <div class="trophy">🏆</div>
+            <small>INFORME DE OPERACIÓN</small>
+            <h1 id="endtitle">Misión completada</h1>
+            <p id="endcopy"></p>
+            <div class="points">
+                <b id="finalscore">0</b>
+                <small>PUNTOS</small>
+            </div>
+            <div class="finalstats">
+                <div>
+                    <b id="ftrust">0%</b>
+                    <small>Confianza</small>
+                </div>
+                <div>
+                    <b id="fmotivation">0%</b>
+                    <small>Motivación</small>
+                </div>
+                <div>
+                    <b id="fresults">0%</b>
+                    <small>Resultados</small>
+                </div>
+            </div>
+            <h3 id="rank"></h3>
+            <p id="lesson"></p>
+            <button id="again">VOLVER A JUGAR　 ↻</button>
+        </section>
+
+        <footer>APRENDE　•　DECIDE　•　LIDERA</footer>
+    </main>
+    <script src="js/missions.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
